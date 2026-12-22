@@ -1,0 +1,13 @@
+ID,Name,Branch,Score,Status
+S001,Aarav,CSE,91,Pass
+S002,Diya,ECE,78,Pass
+S003,Kabir,CSE,56,Pass
+S004,Meera,ME,42,Pass
+S005,Ishaan,ECE,33,Fail
+S006,Riya,CSE,88,Pass
+S007,Vivaan,ME,67,Pass
+S008,Sara,ECE,95,Pass
+S009,Arjun,CSE,49,Pass
+S010,Nisha,ME,29,Fail
+S011,Dev,ECE,73,Pass
+S012,Tara,CSE,82,Pass
